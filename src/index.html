@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ADAGP Tech Ecosystem Career Network proof of concept">
+    <title>ADAGP Tech Ecosystem — Career Network Pilot</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <nav><span class="brand">ADAGP Tech Ecosystem</span><span class="pilot">Proof of concept</span></nav>
+      <div class="hero-copy">
+        <p class="eyebrow">One connected pathway</p>
+        <h1>From student interest to a professional career.</h1>
+        <p>Explore how ADAGP's confirmed programs could connect students, schools, and dealerships to future opportunities.</p>
+      </div>
+      <ol class="pathway" aria-label="Career pathway">
+        <li>Awareness</li><li>Education</li><li>Engagement</li><li>Opportunity</li><li>Employment</li><li>Career Development</li>
+      </ol>
+    </header>
+
+    <main>
+      <section class="confirmed" aria-labelledby="confirmed-title">
+        <div><p class="eyebrow">Confirmed foundation</p><h2 id="confirmed-title">Two programs already move the pathway forward.</h2></div>
+        <div class="programs">
+          <a href="https://adagp.com/association/become-a-tech/" target="_blank" rel="noopener"><strong>Become a Tech</strong><span>Career awareness and training-school connections</span></a>
+          <a href="https://adagp.com/events-initiatives/tech-comp/" target="_blank" rel="noopener"><strong>Tech Comp</strong><span>Hands-on engagement and industry connections</span></a>
+        </div>
+      </section>
+
+      <section class="network" aria-labelledby="jobs-title">
+        <div class="section-head">
+          <div><p class="eyebrow">Proposed Career Network</p><h2 id="jobs-title">See where a technical career could lead.</h2></div>
+          <label>Filter sample roles<input id="search" type="search" placeholder="Title, dealer, or location"></label>
+        </div>
+        <div id="notice" class="notice" role="status"></div>
+        <div class="explorer">
+          <div id="map" class="map" aria-label="Map of sample participating dealerships"></div>
+          <div id="jobs" class="jobs" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="proposal">
+        <p class="eyebrow">Potential expansion — not yet approved</p>
+        <p>School partnerships • Scholarships • Dealer connections • Apprenticeships • Employment • Continuing education • Outcome measurement</p>
+      </section>
+    </main>
+
+    <footer><p>This prototype shows sample data only. Confirm availability and apply on each dealer's own website. No applicant information is collected here.</p></footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
+

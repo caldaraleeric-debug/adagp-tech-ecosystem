@@ -1,0 +1,39 @@
+[
+  {
+    "id": "sample-conicelli-service-tech",
+    "dealerId": "conicelli-autoplex",
+    "title": "Automotive Service Technician",
+    "location": "Conshohocken, PA",
+    "type": "Full time",
+    "pathwayStage": "Employment",
+    "summary": "Illustrative technician listing used to test the pilot experience.",
+    "applyUrl": "https://www.conicelliautoplex.com/employment.htm",
+    "allowedApplyHost": "www.conicelliautoplex.com",
+    "sample": true
+  },
+  {
+    "id": "sample-piazza-apprentice",
+    "dealerId": "piazza-auto-group",
+    "title": "Entry-Level Technician / Apprentice",
+    "location": "West Chester, PA",
+    "type": "Full time",
+    "pathwayStage": "Opportunity",
+    "summary": "Illustrative early-career listing; confirm actual openings on the dealer site.",
+    "applyUrl": "https://www.piazzaautogroup.com/employment/index.htm",
+    "allowedApplyHost": "www.piazzaautogroup.com",
+    "sample": true
+  },
+  {
+    "id": "sample-holman-technician",
+    "dealerId": "holman",
+    "title": "Automotive Technician",
+    "location": "Greater Philadelphia region",
+    "type": "Full time",
+    "pathwayStage": "Employment",
+    "summary": "Illustrative regional listing; use the dealer careers page for current roles.",
+    "applyUrl": "https://www.holman.com/about-us/careers/",
+    "allowedApplyHost": "www.holman.com",
+    "sample": true
+  }
+]
+
