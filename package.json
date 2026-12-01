@@ -1,0 +1,17 @@
+{
+  "name": "adagp-tech-ecosystem",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A safe, static proof of concept for the ADAGP Tech Ecosystem Career Network.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test",
+    "validate": "npm test && npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+

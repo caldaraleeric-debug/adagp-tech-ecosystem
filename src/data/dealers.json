@@ -1,0 +1,33 @@
+[
+  {
+    "id": "conicelli-autoplex",
+    "name": "Conicelli Autoplex",
+    "city": "Conshohocken",
+    "state": "PA",
+    "latitude": 40.0793,
+    "longitude": -75.3016,
+    "careersUrl": "https://www.conicelliautoplex.com/employment.htm",
+    "allowedApplyHost": "www.conicelliautoplex.com"
+  },
+  {
+    "id": "piazza-auto-group",
+    "name": "Piazza Auto Group",
+    "city": "West Chester",
+    "state": "PA",
+    "latitude": 39.9607,
+    "longitude": -75.6055,
+    "careersUrl": "https://www.piazzaautogroup.com/employment/index.htm",
+    "allowedApplyHost": "www.piazzaautogroup.com"
+  },
+  {
+    "id": "holman",
+    "name": "Holman",
+    "city": "Mount Laurel",
+    "state": "NJ",
+    "latitude": 39.934,
+    "longitude": -74.891,
+    "careersUrl": "https://www.holman.com/about-us/careers/",
+    "allowedApplyHost": "www.holman.com"
+  }
+]
+
